@@ -1,6 +1,6 @@
 # How to query the data?
 
-Data querying is based off of [this blog post.](https://blog.ip2location.com/knowledge-base/importing-ip2location-data-into-redis-and-querying-with-php/) for the all the current supported databases.
+Data querying is based off of [this blog post](https://blog.ip2location.com/knowledge-base/importing-ip2location-data-into-redis-and-querying-with-php/) for the all the current supported databases.
 
 In short, you need to convert an IP address to a long, then query via zrevrangebyscore.  Like so:
 
