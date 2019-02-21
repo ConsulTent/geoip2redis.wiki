@@ -34,9 +34,9 @@ You may also use `-i 0` which is a special case.  It will generally write out th
 Software77 provides an `IPV4 CSV (gz)` which is the file supported by GeoIP2Redis.
 When you specify `-f software` you have the option of using either `-i 0` or `-i 1` for the input precision.  This will have the following effect:
 
-* `-i 0`: Loads the GEOIP CSV *AS IS* with only a minimal drop of the second column as needed for zrange.
+* `-i 0`: Loads the GEOIP CSV *AS IS* with only a minimal drop of the second column and fourth as needed for zrange.
 * `-i 1`: Loads and **converts** the database into the DB1 format of IP2Location
 
 Here's an example of results when querying the same data:
 
-![](https://user-images.githubusercontent.com/691270/53142554-4abe5200-35cf-11e9-8f92-0b64d58ef390.png)
+![](https://user-images.githubusercontent.com/691270/53142699-e18b0e80-35cf-11e9-95a0-a4e7d02c60ba.png)
