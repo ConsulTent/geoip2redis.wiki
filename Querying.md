@@ -11,7 +11,7 @@ Now we can query Redis using 1746489367 which we got from looking up 8iz.com, wh
 We quickly converted that ip on the cli using PHP:
 `echo "<?php echo \"\n\"; echo ip2long('104.25.80.23'); echo \"\n\n\"; ?>" |php`
 
-![](https://user-images.githubusercontent.com/691270/53140134-bea82c80-35c6-11e9-88a7-4355531d0081.png)
+![](https://user-images.githubusercontent.com/691270/53142554-4abe5200-35cf-11e9-8f92-0b64d58ef390.png)
 
 As you can see, querying either the IP2Location or the Software77 database yields identical data using:
 `zrevrangebyscore DB1 1746489367 1 LIMIT 0 1`
