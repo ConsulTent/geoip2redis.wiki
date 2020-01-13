@@ -24,7 +24,7 @@ All options may change.  As of the current (0.0.3) version the following applies
 
 ### IP2Location
 For `ip2location` this specifies the "db number". For example, `ip2location` distributes databases from 1 to 24, all with different data.  
-They're broken down in Redis sets as 'DB1' .. 'DB24'.  If you don't specify `-i` we'll try to guess, and right now, it's guaranteed to guess wrong.  
+They're broken down into Redis subkey sets as 'DB1' .. 'DB24'.  If you don't specify `-i` we'll try to guess, and right now, it's guaranteed to guess wrong.  
 So use the number of the DB name in the CSV file you downloaded.  For example, for `IP2LOCATION-LITE-DB1.CSV` you would specify `-i 1` and for `IP2LOCATION-LITE-DB11.CSV` you would specify `-i 11`
 
 You may also use `-i 0` which is a special case.  It will generally write out the `0` value for the database header and do minimal processing based on the format specified.
