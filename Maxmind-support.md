@@ -11,3 +11,4 @@ examples:
 
 This will merge/convert then load the converted data into subkey MM3 to be queried as if it were an ip2location database.
 
+See the [Maxmind Example](https://github.com/ConsulTent/geoip2redis/wiki/Example:--Automatically-updating-Maxmind-GeoIP-database) for automatically updating a Maxmind DB.
