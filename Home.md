@@ -1,4 +1,4 @@
-Welcome to the geoip2redis wiki!
+Welcome to the **GeoIP2Redis** wiki!
 
 
 Usage instructions: See [Usage](https://github.com/ConsulTent/geoip2redis/wiki/Usage)
