@@ -18,22 +18,16 @@ Your Redis server should be dedicated for this.  Due to the **[live migration](h
 Set `maxmemory-policy noeviction`, you don't want Redis purging out entries from infrequently queried visitors.
 
 Set:
-
-`maxmemory 0`
-
-`maxmemory-policy noeviction`
-
-`activerehashing no`
-
-`timeout 5`
-
-`tcp-backlog 6000`
-
-`save 10800 1`
-
-`rdbcompression yes`
-
-`rdbchecksum yes`
+```
+maxmemory 0
+maxmemory-policy noeviction
+activerehashing no
+timeout 5
+tcp-backlog 6000
+save 10800 1
+rdbcompression yes
+rdbchecksum yes
+```
 
 
 The above options will help your Redis server be highly responsive with many, many users.  We've clocked over 50k QPS with no issues.  It can handle a lot more.
