@@ -1,1 +1,0 @@
-<a href="https://www.ip2location.com/?rid=1415"><img src="https://www.ip2location.com/assets/img/affiliate_300x250.jpg" width="300" height="350" alt="Leading IP Geolocation solution provider to pinpoint the location of an IP address" /></a>
