@@ -1,6 +1,6 @@
 ## Example
 
-Loading the DB3 ip2location data into Redis via cron job.
+Loading the DB3 IP2Location data into Redis via cron job.
 
 1. Create a geoip2redis directory and redis directory:
 
